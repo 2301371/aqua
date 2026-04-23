@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jaylene Beach Resort</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
+  <link rel="stylesheet" href="style.css" />
+  <script src="app.js"></script>
+</head>
+<body>
+  <div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo">
+        <img src="images/jaylene.jpg" alt="Logo" class="logo-img">
+        <div class="logo-text">
+          <h3>Jaylene Beach Resort</h3>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="#" class="nav-item active"><i class="fa-solid fa-table-cells-large"></i> Dashboard</a>
+        <a href="#" class="nav-item"><i class="fa-regular fa-calendar"></i> Bookings</a>
+        <a href="#" class="nav-item"><i class="fa-regular fa-clock"></i> Wristbands</a>
+        <a href="#" class="nav-item"><i class="fa-regular fa-compass"></i> Monitoring <i class="fa-solid fa-angle-down arrow"></i></a>
+        <a href="#" class="nav-item"><i class="fa-regular fa-bell"></i> Alerts</a>
+        <a href="#" class="nav-item"><i class="fa-regular fa-file-lines"></i> Reports <i class="fa-solid fa-angle-down arrow"></i></a>
+      </nav>
+    </aside>
+
+    <!-- Main -->
+    <main class="main-content">
+      <section class="content-grid">
+
+        <!-- Left Column -->
+        <div class="left-column">
+          <div class="panel large-panel">
+            <div class="panel-header">
+              <h3>Live Monitoring</h3>
+            </div>
+
+            <div class="map-box">
+              <div class="map-controls">
+                <button>+</button>
+                <button>−</button>
+                <button><i class="fa-solid fa-layer-group"></i></button>
+              </div>
+
+              <div class="boundary"></div>
+
+              <div class="dot green-dot" style="top: 32%; left: 23%;"></div>
+              <div class="dot green-dot" style="top: 40%; left: 18%;"></div>
+              <div class="dot green-dot" style="top: 45%; left: 33%;"></div>
+              <div class="dot green-dot" style="top: 34%; left: 41%;"></div>
+              <div class="dot yellow-dot" style="top: 61%; left: 19%;"></div>
+              <div class="dot red-dot" style="top: 58%; left: 27%;"></div>
+              <div class="dot yellow-dot" style="top: 67%; left: 40%;"></div>
+              <div class="dot red-dot" style="top: 48%; left: 58%;"></div>
+
+              <div class="info-popup">
+                <div>
+                  <h4>Ysabell Como</h4>
+                  <p>Wristband: WB-1023</p>
+                  <span class="danger-text">Outside Boundary</span>
+                  <div class="popup-meta">
+                    <small>92 bpm</small>
+                    <small>2:34 PM</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="legend">
+              <span><i class="fa-solid fa-circle green-text"></i> Safe</span>
+              <span><i class="fa-solid fa-circle yellow-text"></i> Near Boundary</span>
+              <span><i class="fa-solid fa-circle red-text"></i> Outside Boundary</span>
+              <span><i class="fa-solid fa-user-group blue-text"></i> Emergency</span>
+            </div>
+          </div>
+
+          <div class="bottom-panels">
+            <div class="panel chart-panel">
+              <div class="panel-header">
+                <h3>Guests by Age Group</h3>
+              </div>
+
+              <div class="donut-wrap">
+                <div class="donut donut-1"></div>
+                <ul class="legend-list">
+                  <li><span><span class="c blue"></span>0 - 12 years</span> <b>28 (22%)</b></li>
+                  <li><span><span class="c green"></span>13 - 18 years</span> <b>32 (25%)</b></li>
+                  <li><span><span class="c yellow"></span>19 - 35 years</span> <b>40 (31%)</b></li>
+                  <li><span><span class="c red"></span>36 - 60 years</span> <b>20 (16%)</b></li>
+                  <li><span><span class="c gray"></span>60+ years</span> <b>8 (6%)</b></li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="panel chart-panel">
+              <div class="panel-header">
+                <h3>Wristband Status</h3>
+              </div>
+
+              <div class="donut-wrap">
+                <div class="donut donut-2"></div>
+                <ul class="legend-list">
+                  <li><span><span class="c green"></span>Active</span> <b>118 (88%)</b></li>
+                  <li><span><span class="c yellow"></span>Inactive</span> <b>8 (6%)</b></li>
+                  <li><span><span class="c red"></span>Removed</span> <b>4 (3%)</b></li>
+                  <li><span><span class="c orange"></span>Low Battery</span> <b>4 (3%)</b></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column -->
+        <div class="right-column">
+          <div class="panel side-panel">
+            <div class="panel-header">
+              <h3>Recent Alerts</h3>
+              <a href="#">View All</a>
+            </div>
+
+            <div class="alert-item">
+              <div class="alert-text">
+                <h4>Outside Boundary</h4>
+                <p>Ysabell Como (WB-1023)</p>
+              </div>
+              <span>2:34 PM</span>
+            </div>
+
+            <div class="alert-item">
+              <div class="alert-text">
+                <h4>Wristband Removed</h4>
+                <p>Kiane Matira (WB-1055)</p>
+              </div>
+              <span>2:21 PM</span>
+            </div>
+
+            <div class="alert-item">
+              <div class="alert-text">
+                <h4>Emergency Button Pressed</h4>
+                <p>Carmela Aldea (WB-1077)</p>
+              </div>
+              <span>2:15 PM</span>
+            </div>
+
+            <div class="alert-item">
+              <div class="alert-text">
+                <h4>Outside Boundary</h4>
+                <p>Kenneth Marie (WB-1088)</p>
+              </div>
+              <span>1:58 PM</span>
+            </div>
+          </div>
+
+          <div class="panel side-panel small-box">
+            <div class="panel-header">
+              <h3>Today's Check In / Out</h3>
+              <a href="#">View All</a>
+            </div>
+
+            <div class="check-grid">
+              <div class="check-card">
+                <div class="mini-icon green">
+                  <i class="fa-solid fa-arrow-right-to-bracket"></i>
+                </div>
+                <div>
+                  <p>Checked In</p>
+                  <h2>96</h2>
+                </div>
+              </div>
+
+              <div class="check-card">
+                <div class="mini-icon red">
+                  <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                </div>
+                <div>
+                  <p>Checked Out</p>
+                  <h2>12</h2>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </section>
+    </main>
+  </div>
+</body>
+</html>
